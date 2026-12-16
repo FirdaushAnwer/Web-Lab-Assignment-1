@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resume | Your Name</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html">Your Name</a>
+    <nav><ul><li><a href="index.html">Home</a></li><li><a href="resume.html" class="active" aria-current="page">Resume</a></li><li><a href="biodata.html">Bio-data</a></li></ul></nav>
+    <button id="theme" type="button">Dark mode</button>
+  </header>
+  <main>
+    <section class="card">
+      <h1>Your Name</h1>
+      <address>Your City, India &middot; <a href="mailto:you@example.com">you@example.com</a> &middot; +91 00000 00000</address>
+      <button type="button" class="btn print">Print / Save as PDF</button>
+    </section>
+    <section class="card">
+      <h2><button type="button" class="toggle" aria-expanded="true">Career Objective</button></h2>
+      <div class="body">
+        <p>To start my career as a software developer where I can apply my programming skills and keep learning.</p>
+      </div>
+    </section>
+    <section class="card">
+      <h2><button type="button" class="toggle" aria-expanded="true">Education</button></h2>
+      <div class="body">
+        <table>
+          <thead><tr><th>Qualification</th><th>Institution</th><th>Year</th><th>Score</th></tr></thead>
+          <tbody>
+            <tr><td>B.Tech (CSE)</td><td>Your College</td><td>2027</td><td>0.0 CGPA</td></tr>
+            <tr><td>Class XII</td><td>Your School</td><td>2023</td><td>00%</td></tr>
+            <tr><td>Class X</td><td>Your School</td><td>2021</td><td>00%</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <section class="card">
+      <h2><button type="button" class="toggle" aria-expanded="true">Technical Skills</button></h2>
+      <div class="body">
+        <ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>jQuery</li><li>PHP</li><li>MySQL</li></ul>
+      </div>
+    </section>
+    <section class="card">
+      <h2><button type="button" class="toggle" aria-expanded="true">Projects</button></h2>
+      <div class="body">
+        <h3>Online Registration Form</h3>
+        <p>A form built with HTML, CSS, jQuery and PHP that validates input and displays the submitted details.</p>
+        <h3>Personal Website</h3>
+        <p>A responsive multi-page resume website hosted on the cloud.</p>
+      </div>
+    </section>
+    <section class="card">
+      <h2><button type="button" class="toggle" aria-expanded="true">Achievements</button></h2>
+      <div class="body">
+        <ul><li>Add a certification here</li><li>Add a competition or activity here</li></ul>
+      </div>
+    </section>
+
+  </main>
+  <footer>&copy; <span id="year"></span> Your Name</footer>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
